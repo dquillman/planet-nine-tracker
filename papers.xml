@@ -2,11 +2,139 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/JXYEi+e3vMqJpQcMEZC4mDOnTZE</id>
   <title>arXiv Query: search_query=all:"Planet Nine" OR all:"Planet 9"&amp;id_list=&amp;start=0&amp;max_results=10</title>
-  <updated>2026-11-30T17:50:23Z</updated>
+  <updated>2026-12-03T05:55:16Z</updated>
   <link href="https://arxiv.org/api/query?search_query=all:%22Planet+Nine%22+OR+all:%22Planet+9%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
-  <opensearch:totalResults>162</opensearch:totalResults>
+  <opensearch:totalResults>165</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.02363v1</id>
+    <title>Disruptions of Planet Nine's Orbit due to Stellar Encounters</title>
+    <updated>2026-12-01T18:18:40Z</updated>
+    <link href="https://arxiv.org/abs/2612.02363v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.02363v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Based on observational evidence from Kuiper Belt Object (KBO) dynamics, a massive outer solar system perturber was proposed over ten years ago, known as Planet Nine (P9). Despite a decade of intense research and observational programs, P9's discovery still remains elusive. Here we show that P9's long-term orbit is effectively unstable owing to gravitational effects from passing stars. P9's semimajor axis shifts abruptly following close stellar encounters and fluctuates widely over its lifetime. Importantly, critical KBO dynamical features persist for a few 100 million years (Myr), even after P9 removal from the solar system. Thus, large shifts in P9's orbit following stellar encounters during the recent past are undetectable, impeding or precluding P9's discovery. Our results also reconcile contradictory evidence for P9's inferred location.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T18:18:40Z</published>
+    <arxiv:comment>In revision. Initial journal submission in different form 03 Feb 2026</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Richard E. Zeebe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00379v1</id>
+    <title>Ten new co-moving white dwarf-substellar binaries discovered as part of the Backyard Worlds Project</title>
+    <updated>2026-11-30T21:14:52Z</updated>
+    <link href="https://arxiv.org/abs/2612.00379v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.00379v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present 10 new white dwarfs with ultracool dwarf companions discovered by citizen scientists as part of the Backyard Worlds: Planet 9 project. The sample includes 8 L dwarf companions, tripling the number of L dwarf companions known in wide orbits around white dwarfs, which includes the third known L-type subdwarf companion. The sample also includes one T dwarf to add to the 11 previously known white dwarf+T dwarf systems. We have spectroscopically confirmed 6 of the white dwarf primaries and substellar companions using optical spectra for the white dwarfs and near-infrared spectra for the companions. A kinematic analysis using proper motions shows all candidate binaries are likely to be bound and not chance alignments. Our sample also include the widest known co-moving white dwarf-brown dwarf pair with a separation of ~282,000 AU.</summary>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T21:14:52Z</published>
+    <arxiv:comment>11 pages, 7 figures, accepted for publication in MNRAS</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.SR"/>
+    <author>
+      <name>S. L. Casewell</name>
+    </author>
+    <author>
+      <name>J. R. French</name>
+    </author>
+    <author>
+      <name>B. A. Henderson</name>
+    </author>
+    <author>
+      <name>J. Debes</name>
+    </author>
+    <author>
+      <name>P. Bergeron</name>
+    </author>
+    <author>
+      <name>A. C. Schneider</name>
+    </author>
+    <author>
+      <name>A. J. Burgasser</name>
+    </author>
+    <author>
+      <name>Daniella Bardalez Gagliuffi</name>
+    </author>
+    <author>
+      <name>Rocio Kiman</name>
+    </author>
+    <author>
+      <name>N. P. Gentile Fusillo</name>
+    </author>
+    <author>
+      <name>S. Blouin</name>
+    </author>
+    <author>
+      <name>M. J. Kuchner</name>
+    </author>
+    <author>
+      <name>J. K. Faherty</name>
+    </author>
+    <author>
+      <name>A. M. Meisner</name>
+    </author>
+    <author>
+      <name>J. D. Kirkpatrick</name>
+    </author>
+    <author>
+      <name>A. Rothermich</name>
+    </author>
+    <author>
+      <name>F. Marocco</name>
+    </author>
+    <author>
+      <name>J. Gagné</name>
+    </author>
+    <author>
+      <name>T. P. Bickle</name>
+    </author>
+    <author>
+      <name>L. Gramaize</name>
+    </author>
+    <author>
+      <name>L. K. Hamlet</name>
+    </author>
+    <author>
+      <name>M. Kabatnik</name>
+    </author>
+    <author>
+      <name>F. Kiwy</name>
+    </author>
+    <author>
+      <name>A. Sainio</name>
+    </author>
+    <author>
+      <name>C. Tanner</name>
+    </author>
+    <author>
+      <name>V. Thakur</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.41595v1</id>
+    <title>On The Survival Of Planet 9 Against Stellar Flybys</title>
+    <updated>2026-11-30T16:44:45Z</updated>
+    <link href="https://arxiv.org/abs/2611.41595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.41595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Planet 9 is a proposed outer Solar System planet on an orbit hundreds of AU wide, invoked to explain some of the orbital patterns seen in trans-Neptunian objects. At such a large distance from the Sun, Planet 9 is much less tightly bound to the Sun than the known Solar System planets. In this study, we test if a planet on such a wide orbit is robust against ejections from stellar flybys. We distinguish between clean and messy ejections, where the latter result in not only Planet 9 being ejected but substantial disruption to the Solar System. Through a combination of numerical and analytic models, we determine that the probability of Planet 9 being ejected throughout the post-birth cluster lifetime of the Solar System is approximately 0.44%. Of these ejections, approximately 1/3 of them are messy and hence are not realistic scenarios; consequently, we obtain a realistic ejection probability of 0.297%. We conclude that Planet 9 is strongly robust against ejection; if Planet 9 ever existed in the Solar System, it is likely still out there.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T16:44:45Z</published>
+    <arxiv:comment>8 pages, 5 figures, to be submitted to the Astrophysical Journal</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Nick Dahlen</name>
+    </author>
+    <author>
+      <name>S. Edelman</name>
+    </author>
+    <author>
+      <name>David V. Martin</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2611.28471v1</id>
     <title>Constraining Planet Nine with Pulsar Timing: Orbit Determination Method from the Acceleration, Jerk, and Snap of the Solar System Barycenter</title>
@@ -219,312 +347,5 @@
     </author>
     <arxiv:doi>10.3847/1538-3881/ae38d3</arxiv:doi>
     <link rel="related" href="https://doi.org/10.3847/1538-3881/ae38d3" title="doi"/>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2604.01323v1</id>
-    <title>Three Thousand Motion-Confirmed L and T Dwarf Candidates from the Backyard Worlds:~Planet 9 Citizen Science Project</title>
-    <updated>2026-04-01T18:58:05Z</updated>
-    <link href="https://arxiv.org/abs/2604.01323v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.01323v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Backyard Worlds: Planet 9 citizen science project uses data from the Wide-field Infrared Survey Explorer to detect infrared objects with significant motion. In this work, we present the majority of the L and T dwarf candidates discovered through this effort. For each candidate, we provide proper motion measurements as well as optical, near-infrared, and mid-infrared photometry (when available), photometric spectral types and distance estimates. Three thousand and six new motion-confirmed discoveries are presented in this work, 2,357 with L-type photometric spectral types and 649 with T-type photometric spectral types. We also present an additional 80 objects as likely L or T dwarfs based on available photometry, but for which a significant motion measurement could not be obtained. We identify 28 objects in this sample as new comoving companions to higher-mass stars, and an additional 9 sources that are candidate binary systems made up of two ultracool dwarfs of L-type or later. Follow-up spectroscopic observations will be necessary to confirm spectral types and further characterize the sources discovered through this project. This work presents the largest single sample of motion-confirmed L and T dwarf discoveries to date, which would more than double the number of known L and T dwarfs, if confirmed. We wish to sincerely thank our citizen scientist collaborators for their monumental efforts that have directly impacted this project's success.</summary>
-    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-04-01T18:58:05Z</published>
-    <arxiv:comment>Accepted to AJ</arxiv:comment>
-    <arxiv:primary_category term="astro-ph.SR"/>
-    <author>
-      <name>Adam C. Schneider</name>
-    </author>
-    <author>
-      <name>Marc J. Kuchner</name>
-    </author>
-    <author>
-      <name>Jacqueline K. Faherty</name>
-    </author>
-    <author>
-      <name>Aaron M. Meisner</name>
-    </author>
-    <author>
-      <name>J. Davy Kirkpatrick</name>
-    </author>
-    <author>
-      <name>Adam J. Burgasser</name>
-    </author>
-    <author>
-      <name>Daniella Bardalez Gagliuffi</name>
-    </author>
-    <author>
-      <name>Thomas P. Bickle</name>
-    </author>
-    <author>
-      <name>Dan Caselden</name>
-    </author>
-    <author>
-      <name>Sarah L. Casewell</name>
-    </author>
-    <author>
-      <name>Jonathan Gagné</name>
-    </author>
-    <author>
-      <name>Easton J. Honaker</name>
-    </author>
-    <author>
-      <name>Frank Kiwy</name>
-    </author>
-    <author>
-      <name>Federico Marocco</name>
-    </author>
-    <author>
-      <name>Austin Rothermich</name>
-    </author>
-    <author>
-      <name>Nikolaj Stevnbak Andersen</name>
-    </author>
-    <author>
-      <name>Lizzeth Ruiz Arroyo</name>
-    </author>
-    <author>
-      <name>Bruce Baller</name>
-    </author>
-    <author>
-      <name>Paul Beaulieu</name>
-    </author>
-    <author>
-      <name>John Bell</name>
-    </author>
-    <author>
-      <name>Martin Bilsing</name>
-    </author>
-    <author>
-      <name>Troy K. Bohling</name>
-    </author>
-    <author>
-      <name>Guillaume Colin</name>
-    </author>
-    <author>
-      <name>Giovanni Colombo</name>
-    </author>
-    <author>
-      <name>Sam Deen</name>
-    </author>
-    <author>
-      <name>Alexandru Dereveanco</name>
-    </author>
-    <author>
-      <name>Kevin Dixon</name>
-    </author>
-    <author>
-      <name>Hugo A. Durantini Luca</name>
-    </author>
-    <author>
-      <name>Deiby Flores</name>
-    </author>
-    <author>
-      <name>Christoph Frank</name>
-    </author>
-    <author>
-      <name>Christopher Fulvi</name>
-    </author>
-    <author>
-      <name>Michael Gallmann</name>
-    </author>
-    <author>
-      <name>Jean Marc Gantier</name>
-    </author>
-    <author>
-      <name>Konstantin Glebov</name>
-    </author>
-    <author>
-      <name>Léopold Gramaize</name>
-    </author>
-    <author>
-      <name>Leslie K. Hamlet</name>
-    </author>
-    <author>
-      <name>Ken Hinckley</name>
-    </author>
-    <author>
-      <name>Kevin Jablonski</name>
-    </author>
-    <author>
-      <name>Peter A. Jałowiczor</name>
-    </author>
-    <author>
-      <name>Martin Kabatnik</name>
-    </author>
-    <author>
-      <name>Peter Kasprowitz</name>
-    </author>
-    <author>
-      <name>K Ly</name>
-    </author>
-    <author>
-      <name>David W. Martin</name>
-    </author>
-    <author>
-      <name>Naoufel Marzak</name>
-    </author>
-    <author>
-      <name>Alexander McColgan</name>
-    </author>
-    <author>
-      <name>Neil J. McEwan</name>
-    </author>
-    <author>
-      <name>Marianne N. Michaels</name>
-    </author>
-    <author>
-      <name>William Pendrill</name>
-    </author>
-    <author>
-      <name>Stéphane Perlin</name>
-    </author>
-    <author>
-      <name>Ben Pumphrey</name>
-    </author>
-    <author>
-      <name>James Rabe</name>
-    </author>
-    <author>
-      <name>Henry Raway</name>
-    </author>
-    <author>
-      <name>Walter Ruben Robledo</name>
-    </author>
-    <author>
-      <name>David Roser</name>
-    </author>
-    <author>
-      <name>Animesh Roy</name>
-    </author>
-    <author>
-      <name>Arttu Sainio</name>
-    </author>
-    <author>
-      <name>Vincent Schindler</name>
-    </author>
-    <author>
-      <name>Manfred Schonau</name>
-    </author>
-    <author>
-      <name>Jörg Schümann</name>
-    </author>
-    <author>
-      <name>Karl Selg-Mann</name>
-    </author>
-    <author>
-      <name>Andrea Serio</name>
-    </author>
-    <author>
-      <name>David Sirbescu-Stanley</name>
-    </author>
-    <author>
-      <name>Patrick Smith</name>
-    </author>
-    <author>
-      <name>Andres Stenner</name>
-    </author>
-    <author>
-      <name>Christine Sunjoto</name>
-    </author>
-    <author>
-      <name>Christopher Tanner</name>
-    </author>
-    <author>
-      <name>Melina Thévenot</name>
-    </author>
-    <author>
-      <name>Vinod Thakur</name>
-    </author>
-    <author>
-      <name>Mayahuel Torres Guerrero</name>
-    </author>
-    <author>
-      <name>Maurizio Ventura</name>
-    </author>
-    <author>
-      <name>Nikita V. Voloshin</name>
-    </author>
-    <author>
-      <name>Jim Walla</name>
-    </author>
-    <author>
-      <name>Zbigniew Wȩdracki</name>
-    </author>
-    <author>
-      <name>Bailey Weyandt</name>
-    </author>
-    <author>
-      <name>Breck Wilhite</name>
-    </author>
-    <author>
-      <name>Spartacus Zitouni</name>
-    </author>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2602.00802v1</id>
-    <title>Has Kronos devoured Planet Nine and its epigones?</title>
-    <updated>2026-01-31T16:25:12Z</updated>
-    <link href="https://arxiv.org/abs/2602.00802v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2602.00802v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>The Planet Nine hypothesis encompasses a body of about 5-8 Earth's masses whose orbital plane would be inclined to the ecliptic by one or two tens of degrees and whose perihelion distance would be as large as about 240-385 astronomical units. Recently, a couple of his epigones have appeared: Planet X and Planet Y. The former is a sort of minor version of Planet Nine in that all its physical and orbital parameters would be smaller. Instead, the latter would have a mass ranging from that of Mercury to the Earth's one and semimajor axis within 100-200 astronomical units. By using realistic upper bounds for the orbital precessions of Saturn, one can get insights on their position which, for Planet Nine, appears approximately confined around its aphelion. Planet Y can be just a Mercury-sized object at no less than about 125 astronomical units, while Planet X appears to be ruled out. Dedicated data reductions by modeling such perturber(s) are required to check the present conclusions, to be intended as hints of what might be detectable should planetary ephemerides include them. A probe on the same route of Voyager 1 would be perturbed by Planet Nine by about 20-40 km after some decades.</summary>
-    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
-    <category term="physics.space-ph" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-01-31T16:25:12Z</published>
-    <arxiv:comment>LaTex, 22 pages, 2 tables, 5 figures. Accepted for publication in Universe</arxiv:comment>
-    <arxiv:primary_category term="astro-ph.EP"/>
-    <arxiv:journal_ref>Universe, 2026, 12(2), 4</arxiv:journal_ref>
-    <author>
-      <name>Lorenzo Iorio</name>
-    </author>
-    <arxiv:doi>10.3390/universe12020042</arxiv:doi>
-    <link rel="related" href="https://doi.org/10.3390/universe12020042" title="doi"/>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2512.17494v1</id>
-    <title>A search for late-type brown dwarfs in the Euclid Quick Data Release 1</title>
-    <updated>2025-12-19T12:05:46Z</updated>
-    <link href="https://arxiv.org/abs/2512.17494v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2512.17494v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present the identification and characterization of 15 mid-to-late T dwarf candidates in the Euclid Quick Release 1 (Q1) dataset, based on a combined photometric and spectroscopic analysis. Candidates were initially selected via color-based cuts in the Euclid $Y_E - J_E$ and $J_E - H_E$ color-color space, targeting the region occupied by ultracool dwarfs in synthetic photometry from the Sanghi et al. (2024) sample. From an initial pool of 38,845 sources, we extracted low-resolution near-infrared spectra from the Euclid NISP instrument and applied a two-stage validation procedure that included spectral template fitting followed by visual inspection. Eight of the 15 validated candidates are newly identified objects with no prior literature association. We examined their morphological and photometric properties and compared them with established spectral standards. Photometric distances were derived using band-averaged distance modulus estimates. We discuss the limitations and promise of the Euclid survey for ultracool dwarf studies, and demonstrate the potential for discovering substellar populations beyond the reach of current wide-field surveys.</summary>
-    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2025-12-19T12:05:46Z</published>
-    <arxiv:primary_category term="astro-ph.SR"/>
-    <author>
-      <name>Frank Kiwy</name>
-    </author>
-    <author>
-      <name>J. Davy Kirkpatrick</name>
-    </author>
-    <author>
-      <name>Adam C. Schneider</name>
-    </author>
-    <author>
-      <name>Aaron M. Meisner</name>
-    </author>
-    <author>
-      <name>Jacqueline K. Faherty</name>
-    </author>
-    <author>
-      <name>Marc J. Kuchner</name>
-    </author>
-    <author>
-      <name>Daniella Bardalez Gagliuffi</name>
-    </author>
-    <author>
-      <name>Sarah L. Casewell</name>
-    </author>
-    <author>
-      <name>Thomas P. Bickle</name>
-    </author>
-    <author>
-      <name>The Backyard Worlds</name>
-    </author>
-    <author>
-      <name> :</name>
-    </author>
-    <author>
-      <name>Planet 9 Collaboration</name>
-    </author>
   </entry>
 </feed>
