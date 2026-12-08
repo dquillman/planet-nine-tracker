@@ -2,11 +2,223 @@
 <feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
   <id>https://arxiv.org/api/JXYEi+e3vMqJpQcMEZC4mDOnTZE</id>
   <title>arXiv Query: search_query=all:"Planet Nine" OR all:"Planet 9"&amp;id_list=&amp;start=0&amp;max_results=10</title>
-  <updated>2026-12-07T17:55:19Z</updated>
+  <updated>2026-12-08T17:28:11Z</updated>
   <link href="https://arxiv.org/api/query?search_query=all:%22Planet+Nine%22+OR+all:%22Planet+9%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
   <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
-  <opensearch:totalResults>165</opensearch:totalResults>
+  <opensearch:totalResults>166</opensearch:totalResults>
   <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.08216v1</id>
+    <title>New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors</title>
+    <updated>2026-12-04T19:08:44Z</updated>
+    <link href="https://arxiv.org/abs/2612.08216v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.08216v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present the spectroscopic follow-up of 200 ultracool and brown dwarf candidates identified by citizen scientists in the Backyard Worlds: Planet 9 collaboration, 81 of which are new discoveries. We individually discuss 25 objects showing signs of youth, 23 with indicators of low metallicity, and 5 with blended spectral binarity signatures. For the young objects, we assess their young moving group membership probabilities using BANYAN~$Σ$ and estimate masses for 11 of them between $13 - 46$ M$_{\rm Jup}$. We also present metallicity estimates for T subdwarfs. We highlight the discovery of an extreme L subdwarf, CWISE J225146.07$-$460704.9, which we type as an esdL$5\pm2$ and is likely a member of the Galactic halo with $\text{[M/H]}=-1.63^{+0.21}_{-0.20}$ dex and $v_\mathrm{tan}=503^{+87}_{-67}$ km/s. We supplement our spectroscopic sample with archival near infrared spectra from the SIMPLE archive and compute Roman Space Telescope synthetic colors in the F106, F129, F158, and F213 bandpasses. From the synthetic colors, we fit color-spectral type polynomial relations for the young, field, and subdwarf objects separately. The resulting polynomials are a useful tool in characterizing and interpreting known and new brown dwarfs in early Roman observations.</summary>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-04T19:08:44Z</published>
+    <arxiv:comment>Submitted to AAS journals, comments welcome. 8 tables, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.SR"/>
+    <author>
+      <name>Easton J. Honaker</name>
+    </author>
+    <author>
+      <name>John E. Gizis</name>
+    </author>
+    <author>
+      <name>Austin Rothermich</name>
+    </author>
+    <author>
+      <name>Adam C. Schneider</name>
+    </author>
+    <author>
+      <name>Jacqueline K. Faherty</name>
+    </author>
+    <author>
+      <name>Marc J. Kuchner</name>
+    </author>
+    <author>
+      <name>J. Davy Kirkpatrick</name>
+    </author>
+    <author>
+      <name>Aaron M. Meisner</name>
+    </author>
+    <author>
+      <name>Kelle L. Cruz</name>
+    </author>
+    <author>
+      <name>Jonathan Gagné</name>
+    </author>
+    <author>
+      <name>Adam J. Burgasser</name>
+    </author>
+    <author>
+      <name>Daniella C. Bardalez Gagliuffi</name>
+    </author>
+    <author>
+      <name>Christian Aganze</name>
+    </author>
+    <author>
+      <name>Michaela B. Allen</name>
+    </author>
+    <author>
+      <name>Katelyn Allers</name>
+    </author>
+    <author>
+      <name>Juan Carlos Beamín</name>
+    </author>
+    <author>
+      <name>Thomas P. Bickle</name>
+    </author>
+    <author>
+      <name>Emily Calamari</name>
+    </author>
+    <author>
+      <name>Dan Caselden</name>
+    </author>
+    <author>
+      <name>Roman Gerasimov</name>
+    </author>
+    <author>
+      <name>Eileen C. Gonzales</name>
+    </author>
+    <author>
+      <name>Chih-Chun Hsu</name>
+    </author>
+    <author>
+      <name>Austin Humphreys</name>
+    </author>
+    <author>
+      <name>Preethi Karpoor</name>
+    </author>
+    <author>
+      <name>Rocio Kiman</name>
+    </author>
+    <author>
+      <name>Mark Popinchalk</name>
+    </author>
+    <author>
+      <name>Grady Robbins</name>
+    </author>
+    <author>
+      <name>Emma Softich</name>
+    </author>
+    <author>
+      <name>Genaro Suárez</name>
+    </author>
+    <author>
+      <name>Christopher A. Theissen</name>
+    </author>
+    <author>
+      <name>Johanna M. Vos</name>
+    </author>
+    <author>
+      <name>Nikolaj Stevnbak Andersen</name>
+    </author>
+    <author>
+      <name>Paul Beaulieu</name>
+    </author>
+    <author>
+      <name>Martin Bilsing</name>
+    </author>
+    <author>
+      <name>Guillaume Colin</name>
+    </author>
+    <author>
+      <name>Tristan Leleux</name>
+    </author>
+    <author>
+      <name>Sam Deen</name>
+    </author>
+    <author>
+      <name>Alexandru Dereveanco</name>
+    </author>
+    <author>
+      <name>Christoph Franck</name>
+    </author>
+    <author>
+      <name>Jean Marc Gantier</name>
+    </author>
+    <author>
+      <name>Sam Goodman</name>
+    </author>
+    <author>
+      <name>Leopold Gramaize</name>
+    </author>
+    <author>
+      <name>Les Hamlet</name>
+    </author>
+    <author>
+      <name>Ken Hinckley</name>
+    </author>
+    <author>
+      <name>Peter Jałowiczor</name>
+    </author>
+    <author>
+      <name>Martin Kabatnik</name>
+    </author>
+    <author>
+      <name>Frank Kiwy</name>
+    </author>
+    <author>
+      <name>Tarun Kota</name>
+    </author>
+    <author>
+      <name>Hugo A. Durantini Luca</name>
+    </author>
+    <author>
+      <name>David W. Martin</name>
+    </author>
+    <author>
+      <name>William Pendrill</name>
+    </author>
+    <author>
+      <name>Tapani Plathan</name>
+    </author>
+    <author>
+      <name>Benjamin Pumphrey</name>
+    </author>
+    <author>
+      <name>Arttu Sainio</name>
+    </author>
+    <author>
+      <name>Jörg Schümann</name>
+    </author>
+    <author>
+      <name>Karl Selg-Mann</name>
+    </author>
+    <author>
+      <name>Andres G. Stenner</name>
+    </author>
+    <author>
+      <name>Guoyou Sun</name>
+    </author>
+    <author>
+      <name>Christopher Tanner</name>
+    </author>
+    <author>
+      <name>Vinod Thakur</name>
+    </author>
+    <author>
+      <name>Melina Thevenot</name>
+    </author>
+    <author>
+      <name>Nikita V. Voloshin</name>
+    </author>
+    <author>
+      <name>Zbigniew Wędracki</name>
+    </author>
+    <author>
+      <name>The Backyard Worlds</name>
+    </author>
+    <author>
+      <name> :</name>
+    </author>
+    <author>
+      <name>Planet 9 Collaboration</name>
+    </author>
+  </entry>
   <entry>
     <id>http://arxiv.org/abs/2612.02363v1</id>
     <title>Disruptions of Planet Nine's Orbit due to Stellar Encounters</title>
@@ -269,83 +481,5 @@
     </author>
     <arxiv:doi>10.1007/s11038-026-09590-6</arxiv:doi>
     <link rel="related" href="https://doi.org/10.1007/s11038-026-09590-6" title="doi"/>
-  </entry>
-  <entry>
-    <id>http://arxiv.org/abs/2604.09845v1</id>
-    <title>Spectroscopic Characterization of WD J000801.25-350450 and its Two Co-Moving Companions</title>
-    <updated>2026-04-10T19:18:26Z</updated>
-    <link href="https://arxiv.org/abs/2604.09845v1" rel="alternate" type="text/html"/>
-    <link href="https://arxiv.org/pdf/2604.09845v1" rel="related" type="application/pdf" title="pdf"/>
-    <summary>We present new spectroscopic data for Gaia DR3 2309499817384726016 (WD0008-350A) and its two wide, co-moving, low-mass companions. We confirm the white dwarf is a hydrogen-rich DA, with T$_{\rm eff}$=6200$\pm$90~K and a mass of 0.63$\pm$0.03~M${\odot}$, close to that of the average white dwarf.
-  Near-infrared spectra of the two stellar companions to WD0008-350A reveal that the inner companion is an M dwarf, exhibiting a spectral type of M8. Furthermore, the outer companion is identified as a possible M6 + M9 binary. This paper examines the evidence which suggests the system may be quadruple.</summary>
-    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
-    <published>2026-04-10T19:18:26Z</published>
-    <arxiv:comment>9 pages, 4 figures. Accepted by the Astronomical Journal</arxiv:comment>
-    <arxiv:primary_category term="astro-ph.SR"/>
-    <author>
-      <name>Peter A. Jałowiczor</name>
-    </author>
-    <author>
-      <name>Thomas P. Bickle</name>
-    </author>
-    <author>
-      <name>J. Davy Kirkpatrick</name>
-    </author>
-    <author>
-      <name>Sarah L. Casewell</name>
-    </author>
-    <author>
-      <name>Nicola Gentile Fusillo</name>
-    </author>
-    <author>
-      <name>Adam C. Schneider</name>
-    </author>
-    <author>
-      <name>Jonathan Gagné</name>
-    </author>
-    <author>
-      <name>Jacqueline K. Faherty</name>
-    </author>
-    <author>
-      <name>Aaron M. Meisner</name>
-    </author>
-    <author>
-      <name>Marc J. Kuchner</name>
-    </author>
-    <author>
-      <name>Adam J. Burgasser</name>
-    </author>
-    <author>
-      <name>Austin Rothermich</name>
-    </author>
-    <author>
-      <name>Alexia Bravo</name>
-    </author>
-    <author>
-      <name>Michiharu Hyogo</name>
-    </author>
-    <author>
-      <name>Mark Popinchalk</name>
-    </author>
-    <author>
-      <name>Alex J. Brown</name>
-    </author>
-    <author>
-      <name>Alberto Rebassa-Mansergas</name>
-    </author>
-    <author>
-      <name>Raquel Murillo-Ojeda</name>
-    </author>
-    <author>
-      <name>The Backyard Worlds</name>
-    </author>
-    <author>
-      <name> :</name>
-    </author>
-    <author>
-      <name>Planet 9 Collaboration</name>
-    </author>
-    <arxiv:doi>10.3847/1538-3881/ae38d3</arxiv:doi>
-    <link rel="related" href="https://doi.org/10.3847/1538-3881/ae38d3" title="doi"/>
   </entry>
 </feed>
